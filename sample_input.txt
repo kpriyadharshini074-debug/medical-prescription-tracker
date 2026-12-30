@@ -1,0 +1,62 @@
+2
+7
+1
+RX-1001
+PAT-101
+Meera Nair
+Dr. Arun Kumar
+Paracetamol
+500 mg
+32-13-2026
+30-12-2026
+5
+1
+rx-1001
+1
+RX-1002
+PAT-102
+Rahul Sharma
+Dr. Priya Menon
+Amoxicillin
+250 mg
+28-12-2026
+7
+1
+RX-1003
+PAT-101
+Meera Nair
+Dr. Arun Kumar
+Cetirizine
+10 mg
+29-12-2026
+3
+2
+3
+PAT-101
+3
+PAT-999
+4
+RX-1002
+4
+RX-9999
+5
+RX-1002
+5
+500 mg twice daily
+8
+6
+RX-1002
+y
+7
+6
+RX-1003
+n
+6
+RX-1001
+y
+7
+6
+RX-0000
+9
+abc
+8
